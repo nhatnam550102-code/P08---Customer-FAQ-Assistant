@@ -2,7 +2,7 @@ P08---Customer-FAQ-Assistant
 **Section**: 03 Customer Service Efficiency <br/>
 **Workflow step**: Step 2 of 4 <br/>
 **Current version**: v1.2 <br/>
-**Status:** ✅ OpenAI · OpenAI · GPT-5 Mini <br/>
+**Status:** ✅ OpenAI · GPT-5 Mini <br/>
 **Last updated:** November 2026 <br/>
 # Prompt Text (v1.2 — current)<br/>
 **Role**  
