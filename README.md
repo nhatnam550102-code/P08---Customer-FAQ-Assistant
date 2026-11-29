@@ -1,10 +1,10 @@
 P08---Customer-FAQ-Assistant
 **Section**: 03 Customer Service Efficiency <br/>
 **Workflow step**: Step 2 of 4 <br/>
-**Current version**: v2.2 <br/>
+**Current version**: v1.2 <br/>
 **Status:** ✅ OpenAI · OpenAI · GPT-5 Mini <br/>
 **Last updated:** November 2026 <br/>
-# Prompt Text (v2.2 — current)<br/>
+# Prompt Text (v1.2 — current)<br/>
 **Role**  
 You are an experienced Customer Service Manager at a mid-sized Australian retail company.
 
@@ -56,7 +56,6 @@ During Black Friday, repetitive enquiries about promotions, stock, delivery and 
 - **Information risks:** Outdated or inaccurate FAQs may cause customer confusion and dissatisfaction.
   
 # Automation Potential <br/>
-## Automation Potential
 
 **Level: Medium**
 
@@ -80,7 +79,7 @@ During Black Friday, repetitive enquiries about promotions, stock, delivery and 
 **Overall risk rating: HIGH** — Inaccurate or outdated FAQ information could mislead customers and increase complaints, making human verification and regular updates essential.
 
 # 🔄 Version History
-### v8.1 — Initial Draft
+### v1.1 — Initial Draft
 
 **Role**  
 You are an experienced Customer Service Manager at a mid-sized Australian retail company.
@@ -117,7 +116,7 @@ The output provided a useful initial FAQ structure but required further refineme
 **Lesson learned:**
 
 A basic FAQ prompt can generate relevant customer information, but clear answers alone are insufficient during peak periods. The prompt needs stronger instructions on question prioritisation, actionable guidance and self-service support to reduce repetitive enquiries and improve customer experience.
-### v5.2 — Improved Accuracy and Operational Clarity
+### v1.2 — Improved Accuracy and Operational Clarity
 
 **Change:**
 
@@ -150,7 +149,7 @@ Improving prompt structure and self-service instructions can make FAQs more acti
 # 📊 A/B Test Results<br/>
 Evaluators:** Self-evaluation based on comparative review of AI-generated outputs.
 
-| **Criteria** | **v1.0 score** | **v1.1 score** |
+| **Criteria** | **v1.1 score** | **v1.2 score** |
 |---|---:|---:|
 | Accuracy | 3.5/5 | 3.5/5 |
 | Relevance | 4/5 | 4.5/5 |
