@@ -155,3 +155,6 @@ Evaluators:** Self-evaluation based on comparative review of AI-generated output
 | Relevance | 4/5 | 4.5/5 |
 | Usability | 3/5 | 4/5 |
 | **Overall** | **3.5/5** | **4/5** |
+#Related Prompts
+Previous in chain: [P01](https://github.com/nhat0nam550102-code/01---Product-Inventory-Planning.git), [P02(https://github.com/nhatnam550102-code/P02-Sales-Demand-Analysis-Assistant.git), [P03](https://github.com/nhatnam550102-code/P03-Inventory-Stock-Allocation.git), [P05](https://github.com/nhatnam550102-code/P05---Pre-Shift-Briefing-Assistant.git), [P07](https://github.com/nhatnam550102-code/P07---Customer-handling-.git), [P08](8: https://github.com/nhatnam550102-code/P08---Customer-FAQ-Assistant.git)
+Next in chain: [P09](https://github.com/nhatnam550102-code/P09-customer-repsone-draft-assistan-.git)
